@@ -48,6 +48,7 @@ HTTP의 커넥션의 양 끝단에서 암호화하기위해 보안소켓계층(S
 
 
 ### 트랜잭션 : request - response
+
 1) Method : 모든 http요청메시지는 한개의 메서드를 갖는다
 종류) GET, PUT, DELETE, POST, HEAD
 
@@ -63,20 +64,37 @@ ex) 200, 302, 404
 
 
 ### 메시지
-시작줄 + header + body 로 구성되어 있다.
+*클라이언트 -메시지 인바운드(서버방향)->서버
+*클라이언트 <-메시지 아웃바운드(사용자 에이전트 방향)-서버
+*메시지는 다운스트림으로 흐른다(순차적)
+
+메시지는 시작줄 + header + body 로 구성되어 있다.
+시작줄) 이것이 어떤 메시지인지 서술
+header) 속성
+body) 데이터
+-시작줄과 헤더는 줄 단위로 분리된 아스키 문자열. 각 줄은 캐리지 리턴과 개행문자로 구성된 두 글자의 줄바꿈 문자열(CRLF)로 끝남.
 
 (1) request message
 시작줄) GET/test/hi-there.text HTTP/1.0
 HEADER) Accept: text/*
         Accept-Language: en, fr
 
-test/hi-there.text. == 로컬 리소스
+*test/hi-there.text. == 로컬 리소스
+[request 형식]
+<메서드><요청URL(절대경로)><버전(HTTP/메이저.마이너)>
+<헤더>
+<본문>
 
 (2) response message
 시작줄) HTTP/1.0 200 OK
 HEADER) Content-type : text/plain
         Content-length : 19
 BODY) Hi! I'm a message!
+
+[response 형식]
+<버전><상태코드><사유 구절>
+<헤더>
+<본문>
 
 
 
