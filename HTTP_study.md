@@ -16,3 +16,77 @@ URL은 scheme(프로토콜서술, 보통 http://) + 서버의 인터넷주소(ww
 
 
 ### 트랜잭션 : request - response
+1) Method : 모든 http요청메시지는 한개의 메서드를 갖는다
+종류) GET, PUT, DELETE, POST, HEAD
+
+2) HTTP상태코드
+ex) 200, 302, 404
+
+3)웹 페이지는 여러 객체로 이루어 질 수 있다
+: application은 보통 하나의 작업을 수행하기 위해 여러 http transaction을 수행한다
+따라서 웹페이지는 하나의 리소스가 아닌 리소스의 모음이다.
+
+
+### 메시지
+시작줄 + header + body 로 구성되어 있다.
+
+(1) request message
+시작줄) GET/test/hi-there.text HTTP/1.0
+HEADER) Accept: text/*
+        Accept-Language: en, fr
+
+test/hi-there.text. == 로컬 리소스
+
+(2) response message
+시작줄) HTTP/1.0 200 OK
+HEADER) Content-type : text/plain
+        Content-length : 19
+BODY) Hi! I'm a message!
+
+
+### TCP 커넥션
+HTTP : application계층
+TCP : 전송 계층
+IP : 네트워크 계층
+네트워크를 위한 링크 인터페이스 : 데이터 링크 계층
+물리적인 네트워크 하드웨어 : 물리계층
+
+TCP 는 (1)오류없는 데이터 전송 (2)순차적 전달 (3)조각나지 않는 데이터 스트림(어떤크기든 언제든 보낼수있음)
+TCP/IP는 패킷교환네트워크 프로토콜의 집합, 각 네트워크와 하드웨어의 특성을 숨기고 서로 신뢰성 있는 의사소통을 하게 해줌
+TCP 커넥션이 맺어지면 클라이언트와 서버 컴퓨터 간에 교환되는 메시지가 없어지거나, 손상되거나, 순서가 뒤바뀌어 수신되는 일이 없다
+
+URL 에는 IP 주소와 포트번호를 확인 할 수 있다
+* 호스트명(host name) == ip주소에 대한 이해하기 쉬운 형태의 별명 ex) www.nescape.com
+* host name은 DNS(domain name service)를 통해 ip로 변환될 수 있다.
+
+<통신 순서>
+웹브라우저는 서버의 url에서 호스트 명을 추출
+웹브라우저는 서버의 호스트 명은 ip로 변환
+웹브라우저는 url에서 포트번호 추출
+웹브라우저는 웹서버와 tcp connectiondmf aowsmsek
+웹브라우저는 서버에 http request를 보낸다
+서버는 웹브라우저에 http response 한다
+커넥션이 닫히면 웹브라우저는 문서를 보여준다
+
+Telnet : 키보드를 목적지의 tcp포트로 연결해주고 출력 tcp포트를 화면으로 연결해준다 
+주로 원격 터미널 세션을 위해 사용
+
+
+### 웹 구성요소
+1) proxy : 클라이어튼와 서버 사이에 위치한 HTTP 중개자
+client와 server 사이에 위치하여, 클라이언트의 모든 HTTP 요청을 받아 서버에 전달한다. (사용자를 대신하여 서버에 접근하는 격)
+주로 보안을 위해 사용되며, 모든 웹 트래픽 흐름 속에서 신뢰할 만한 중개자 역할
+프락시는 요청과 응답을 필터링한다.
+
+2) 캐시 : 많이 찾는 웹페이지를 클라이언트 가까이에 보관하는 HTTP 창고
+
+3) 게이트웨이:다른 서버들의 중개자로 동작하는 특별한 서버.
+주로 HTTP 트래픽을 다른 프로토콜로 변환하기 위해 사용된다.
+언제나 스스로가 리소스를 갖고 있는 진짜 서버인 것 처럼 요청을 다룬다.
+
+4) 터널 : 두 커넥션 사이에서 raw데이터를 열어보지 않고 그대로 전달해주는 HTTP 애플리케이션.
+HTTP터널은 주로 비 HTTP데이터를 하나 이상의 HTTP연결을 통해 그래도 전송해주기 위해 사용됨.
+ex) 암호화된 SSL 트래픽을 HTTP 커넥션으로 전송함으로써 웹 트래픽만 허용하는 사내 방화벽을 통과시키는 것.
+
+
+
