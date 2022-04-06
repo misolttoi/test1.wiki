@@ -51,16 +51,26 @@ HTTP의 커넥션의 양 끝단에서 암호화하기위해 보안소켓계층(S
 
 1) Method : 모든 http요청메시지는 한개의 메서드를 갖는다
 종류) GET, PUT, DELETE, POST, HEAD
+-GET : 서버에서 어떤 문서를 가져온다
+-POST : 서버가 처리해야할 데이터를 보낸다
+-OPTIONS : 웹서버의 지원범위 or 웹서버의 특정 리소스에 대한 지원범위를 확인한다
+-HEAD : 서버에서 어떤 문서에 대해 헤더만 가져온다
+-PUT : 서버에 요청 메시지의 본문을 저장한다
+-TRACE : 메시지가 프락시를 거쳐 서버에 도달하는 과정을 추적한다
+-DELETE : 서버에서 문서를 제거한다
 
 
 2) HTTP상태코드
 ex) 200, 302, 404
-
+100-199 : 정보
+200-299 : 성공
+300-399 : 리다이렉션
+400-499 : 클라이언트 요청 에러
+500-599 : 서버 에러
 
 3)웹 페이지는 여러 객체로 이루어 질 수 있다
 : application은 보통 하나의 작업을 수행하기 위해 여러 http transaction을 수행한다
 따라서 웹페이지는 하나의 리소스가 아닌 리소스의 모음이다.
-
 
 
 ### 메시지
@@ -91,10 +101,18 @@ HEADER) Content-type : text/plain
         Content-length : 19
 BODY) Hi! I'm a message!
 
-[response 형식]
+[response 형식] : 수행결과에 대한 상태정보와 결과 데이터를 클라이언트에게 돌려준다.
 <버전><상태코드><사유 구절>
 <헤더>
 <본문>
+
+
+(3) HEADER : 시작줄 다음에는 0개, 1개 혹은 여러개의 HTTP 헤더가 온다.
+HTTP 헤더는 이름,쉼표,공백,필드값,CRLF 가 순서대로 온다
+ex) Date: Tue,3 Oct 1997 02:16:03 GMT == 서버가 응답을 만들어 낸 시간
+Content-length: 15040 == 15040byte의 데이터를 포함한 본문
+Content-type: image/gif == 본문은 gif 이미지다
+Accept: image/gif, image/jpeg, text/html == 클라이언트는 gif,jpeg이미지와 html 을 받아들일 수 있다
 
 
 
