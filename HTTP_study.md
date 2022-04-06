@@ -167,6 +167,39 @@ HTTP 헤더는 이름,쉼표,공백,필드값,CRLF 가 순서대로 온다
 
 > Accept: image/gif, image/jpeg, text/html == 클라이언트는 gif,jpeg이미지와 html 을 받아들일 수 있다
 
+> > a) 일반헤더 : 클라이언트와 서버 양쪽 모두가 사용. ex) date header
+
+메시지에 대한 기본적인 정보 제공.
+
+ex) Connection, Date, MIME-Version, Trailer chunked transfer, Transfer-Encoding, Upgrade, Via
+
+> > > 일반 캐시 헤더 : 원 서버로부터 객체를 가져오는 대신 로컬 복사본으로 캐시할 수 있도록 해주는 헤더 ex) Cache-Control, Pragma
+
+> > b) 요청헤더 : request message를 위한 헤더. 서버에게 클라이언트가 받고자하는 데이터의 타입이 무엇인지와 같은 부가정보를 제공. ex) Accept:*/*
+
+ex) Client-IP, From , Host, Referer, UA-Color, UA-CPU, UA-Disp, UA-OS, UA-Pixels, User-Agent
+
+> > > 클라이언트는 Accept 관련 헤더를 이용하여 서버에게 자신의 선호와 능력을 알려 줄 수 있다. ex) Accept, Accept-Charset 등등
+
+> > > 조건부요청헤더 ex) Expect, If-Match, Range 등등
+
+> > > 요청 보안 헤더 : 인증요구/응답 체계 ex) Authorization, Cookie
+
+> > > 프락시 요청 헤더 ex) Max-Forwards, Proxy-Authorization, Proxy-Connection 
+
+> > c) 응답헤더 : 응답메시지의 헤더. ex) Server: Tiki-Hut/1.0
+
+> > > 협상헤더 ex) Vary, Accept-Ranges
+
+> > > 응답 보안 헤더 ex) Proxy-Authenticate, Set-Cookie, WWW-Authenticate
+
+> > d) entity header : 본문에 대한 헤더. 본문에 들어있는 데이터의 타입이 무엇인지 알려준다. ex) Content-type: text/html; charset=etf-8
+
+> > > contents header : 본문의 콘텐츠에 대한 구체적인 정보 제공 ex) Content-Encoding, Content-Length, Content-Type 등등
+
+> > > 본문 캐싱 헤더 : 리소스에 대해 캐시된 사본이 아직 유효한지에 대한 정보와 캐시된 리소스가 더이상 유효하지않게되는 시점을 추정하기 위한 단서 ex) Last-Modified, Expires, ETag
+
+> > e) 확장헤더 : 비표준헤더. 
 ***
 
 ## TCP 커넥션
