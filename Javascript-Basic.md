@@ -173,6 +173,7 @@ ex) navigator.userAgent;
 function 함수명(){
     자바스크립트코드;}
 ~~~
+~~~
 참조변수 = function(){
     자바스크립트코드;}
 ~~~
