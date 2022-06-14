@@ -124,3 +124,16 @@ for(var i =1; i<=10; i++){
 ### continue문
 반복문에서만 사용할 수 있습니다. while문에 사용할 경우 continue문 다음에 오는 코드는 무시하고 바로 조건식으로 이동해 조건 검사를 합니다.<br>
 for문에서 continue문은 continue문 다음에 오는 코드는 무시하고 바로 증감식으로 이동하여 증감 연산을 실행함.
+
+## 객체
+자바스크립트는 객체 기반의 언어입니다. <br>
+객체(object), method(켜다 끄다 볼륨을 높이다) , property(너비,높이,색상,무게) <br>
+`객체.메서드();` <br>
+`객체.속성;` <br>
+`객체.속성=값;` <br>
+### 객체의 종류
+* 내장객체
+
+* 브라우저객체모델(browser object model) BOM
+window, screen, location, history, navigator
+* 문서객체모델(Document object model) DOM
