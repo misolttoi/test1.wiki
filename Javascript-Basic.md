@@ -1,0 +1,126 @@
+## 내부 스크립트 외부로 분리 
+`<script src = "JS파일경로"></script>`
+
+## 변수
+variable 은 변하는 데이터(value)를 저장할 수 있는 메모리 공간.<br>
+변수에는 데이터가 오직 한 개만 저장됩니다. <br>
+`var 변수명;`<br>
+`var 변수명=값;`
+
+* 문자형<br>
+`var s="javascript";`<br>
+`var num="100";`<br>
+`var tag="<h1>String</h1>;`
+* 숫자형<br>
+`var s = 100;`<br>
+`var t = Number("500");` <br>
+* 논리형<br>
+`var s = true;` <br>
+`var k  = Boolean("hello");` //true <br>
+`var d = Boolean(null);` // false <br>
+undefined는 변수 s에 값이 등록되기 전의 기본값, null은 변수에 저장된 값이 null인 경우. null은 변수에 저장된 데이터를 비우고자 할 때 사용하는 값.
+* typeof <br>
+`document.write(typeof num);`<br>
+변수명 첫글자로는 $,_,영문자만 가능함<br>
+변수명 사용할 때 대/소문자 구분해야함.
+
+## 연산자
+% 나머지 <br>
+~~~
+<script>
+    var num 1 = 15;
+    var num2 = 2;
+    var result;
+    result = num1%num2;
+    document.write(result, "<br>");
+</script>
+~~~
+* 대입연산자<br>
+A+=B 는 A=A+B <br>
+A*=B 는 A=A*B 등등
+~~~
+var num1 = 10;
+var num2 = 3;
+
+num1 += num2; //num1 = num1(10)+num2(3);
+document.write(num1) //13
+
+num1 -= num2; // num1 = num1(13)-num2(3);
+document.write(num1) //10
+
+num1 %= num2; // num1 = num1(10)%num2(3);
+document.write*num1) //1
+~~~
+* 증감연산자 <br>
+숫자형데이터를 1씩 증가(++) , 1씩감소(--). <br>
+증감연산자는 피연산자가 한개만 필요한 단항연산자로 변수의 어느위치에 오는가에 따라 결과값이 달라짐.<br>
+
+`var a = ++b` b의값을 1만큼 증가가 실행되고, 증가된 b값을 a에 대입한다 <br>
+`var a = b++` b의 값을 a에 대입하고, b의 값을 1만큼 증가시킨다.<br>
+
+* 비교연산자 <br>
+>, <, >=, <=, ==(값만일치), ===(자료형과 값 모두 일치), !=(값불일치), !==(자료형과 값 모두 불일치)
+* 논리연산자<br>
+|| or연산자 <br>
+&& and연산자 <br>
+! not연산자
+* 연산자 우선순위 <br>
+() > 단항연산자(--,++,!) > 산술연산자(*,%,/,-/+) > 비교연산자 > 논리연산자 > 대입연산자 <br>
+
+## 조건문
+~~~
+if(조건식){
+    자바스크립트코드1;
+}else if(조건식2){
+    자바스크립트코드2;
+}else{
+    자바스크립트코드3;
+}
+~~~
+조건식에 0, null, "", undefined가 입력되면 false 를 반환함<br>
+
+## 선택문(switch문)
+변수에 저장된 값과 스위치문에 있는 경우(case)의 값을 검사하여 변수와 경우의 값에서 일치하는 값이 있을 때 해당 코드를 실행합니다.<br>
+스위치문은 여러 경우의 값 중 일치하는 데이터를 찾아 그에 해당하는 코드를 실행시킬 때 사용합니다.
+~~~
+var 변수 = 초기값;
+switch(변수){
+    case 값1: 코드1;
+    break;
+    case 값2: 코드2;
+    break;
+    case 값3: 코드3;
+    break;
+    
+    default: 코드4;}
+~~~
+
+## 반복문
+### while 문
+~~~
+var 변수 = 초기값;
+while(조건식){ 자바스크립트코드; 증감식;}
+~~~
+(예시)
+~~~
+var i = 1;
+while(i<=30){
+    if(i%2==0 && i%6==0){
+    document.write(i, "<br>");}
+    i++}
+~~~
+### do while 문
+한번은 코드를 실행하고 조건식을 검사함 (while문의 경우에는 조건식의 만족여부를 먼저 검사 한 뒤 중관호에 있는 코드 실행여부는 결정함)
+### for 문
+`for(초기값; 조건식; 증감식){자바스크립트코드;}`
+(예시)
+~~~
+for(var i =1; i<=10; i++){
+    document.write("repeat" +i);
+}
+~~~
+### break문
+조건식과 상관없이 강제로 반복문을 종료합니다.
+### continue문
+반복문에서만 사용할 수 있습니다. while문에 사용할 경우 continue문 다음에 오는 코드는 무시하고 바로 조건식으로 이동해 조건 검사를 합니다.<br>
+for문에서 continue문은 continue문 다음에 오는 코드는 무시하고 바로 증감식으로 이동하여 증감 연산을 실행함.
