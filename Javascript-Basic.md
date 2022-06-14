@@ -133,7 +133,36 @@ for문에서 continue문은 continue문 다음에 오는 코드는 무시하고 
 `객체.속성=값;` <br>
 ### 객체의 종류
 * 내장객체
-
 * 브라우저객체모델(browser object model) BOM
 window, screen, location, history, navigator
 * 문서객체모델(Document object model) DOM
+
+### 내장객체
+`참조변수(인스턴스이름) = new 생성함수()` <br>
+`var t = new Date();` <br>
+날짜 정보를 가져올때(get) , 날짜 정보를 수정할 때(set) <br>
+Math.random()  0~1사이의 난수를 반환합니다. <br>
+배열객체, 문자열객체 
+
+### BOM
+* window객체
+open("URL", "새창이름", "새창옵션") <br>
+`window.open("winpopup.html", "pop1", "width=300, height=400, left=300, top=50, scrollbars=no")` <br>
+alert(data) <br>
+`alert("잘못입력했습니다")` <br>
+prompt("질문","답변") <br>
+`prompt("당신의연령은?", "0");` <br>
+confirm("질문내용") 확인은 true, 취소는 false를 반환합니다 <br>
+`confirm("정말로 삭제하겠습니까?");`<br>
+일정한 시간 간격으로 코드 실행하기<br>
+setInterval(). clearInterval(). setTimeout(). clearTimeout()<br>
+* screen 객체
+사용자의 모니터정보(속성)를 제공하는 객체. <br>
+ex) screen.width;
+* location 객체
+ex) location.href="http://www.naver.com"; <br>
+ex) location.reload();
+* history 객체
+ex) history.back();
+* navigator 객체
+ex) navigator.userAgent;
