@@ -34,10 +34,10 @@ SELECT 컬럼이름 from 테이블이름;
 <br> 여러개도 선택가능 : select 컬럼이름1, 컬럼이름2, 컬럼이름3 from 테이블이름;
 
 # CRUD
-Create Read Update Delete
-Create => insert into
-delete => drop table
-read => select column_name from table_name
+Create Read Update Delete<br>
+Create => insert into<br>
+delete => drop table   **OR**   delete from table_name **where column_name=value**<br>
+read => select column_name from table_name<br>
 update => update table_name SET column_name="변경할값" WHERE column_name="변경전기존값";
 <br> UPDATE 테이블이름 SET 변경할내용 WHERE 변경할부분에대한기준;
 
