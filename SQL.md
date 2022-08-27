@@ -39,6 +39,7 @@ Create => insert into
 delete => drop table
 read => select column_name from table_name
 update => update table_name SET column_name="변경할값" WHERE column_name="변경전기존값";
+<br> UPDATE 테이블이름 SET 변경할내용 WHERE 변경할부분에대한기준;
 
 ### AS
 SELECT column_name **AS** 나에게보여지는변경된컬럼이름, column_name, column_name from 테이블이름;
