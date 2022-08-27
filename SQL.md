@@ -13,6 +13,7 @@ column_name data_type NOT_NULL/NULL DEFAULT "디폴트값",<br>
 PRIMARY KEY(기본키 할당 할column_name) );
 
 ### TABLE 확인 : show tables;
+### TABLE 상세 확인 : desc 테이블명;
 
 ### TABLE 제거
 DROP TABLE 테이블이름;
