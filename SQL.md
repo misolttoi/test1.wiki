@@ -12,7 +12,7 @@ column_name data_type NOT_NULL/NULL DEFAULT "디폴트값",<br>
 column_name data_type NOT_NULL/NULL DEFAULT "디폴트값",<br>
 PRIMARY KEY(기본키 할당 할column_name) );
 
-### 만약 column에서 값을 자동증가할것이면 column_name data_type **AUTO_INCREMENT** NOT_NULL/NULL DEFAULT "디폴트값", 꼭할것
+<br>만약 column에서 값을 자동증가할것이면 column_name data_type **AUTO_INCREMENT** NOT_NULL/NULL DEFAULT "디폴트값", 꼭할것<br>
 
 ### TABLE 확인 : show tables;
 ### TABLE 상세 확인 : desc 테이블명;
