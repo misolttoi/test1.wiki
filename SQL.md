@@ -38,10 +38,13 @@ Create Read Update Delete
 Create => insert into
 delete => drop table
 read => select column_name from table_name
-update =>
+update => update table_name SET column_name="변경할값" WHERE column_name="변경전기존값";
 
 ### AS
 SELECT column_name **AS** 나에게보여지는변경된컬럼이름, column_name, column_name from 테이블이름;
 
 ## WHERE : 특정값이 포함되었는지 확인하기 =>update에 활용가능
 select * from 테이블이름 WHERE column_name=value;
+
+### UPDATE 방법
+UPDATE 테이블이름 SET column_name="변경값" WHERE column_name='변경할 기존의 값';
