@@ -49,3 +49,11 @@ select * from 테이블이름 WHERE column_name=value;
 
 ### UPDATE 방법
 UPDATE 테이블이름 SET column_name="변경값" WHERE column_name='변경할 기존의 값';
+
+
+# DB 외부 접속
+mysql실행 (권한부여필수)
+## source 파일명.sql 하면 해당 sql파일실행됨
+## CONCAT(데이터 병합)
+SELECT CONCAT(컬럼1, 컬럼2, '텍스트', 컬럼3) AS '병합컬럼이름' from 테이블명;
+<br> SELECT 컬럼1 AS 변경이름, 컬럼2 AS 변경이름 CONCAT(컬럼1, 컬럼2, 컬럼3, '텍스트') AS '병합컬럼이름' from 테이블명;
