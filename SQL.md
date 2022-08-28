@@ -72,5 +72,9 @@ ex)SELECT CONCAT ( SUBSTRING(title, 1, 10), '...') AS 'short title' FROM books;
 SELECT REPLACE('기본스트링', '변경할부분', '변경내용');
 <br>
 변경할 내용은 대소문자 구분함!!
-ex) select replace(title, 'e', '3') from books;
+<br> ex) select replace(title, 'e', '3') from books;
 <br> 다른 함수와 함께하는 예제)) select concat(substring(replace(title, 'e', '3'), 1, 10), '...') as 'new title' from books;
+
+## REVERSE
+SELECT REVERSE('해당스트링');
+<br> 예제) select concat(author_name, reverse(author_name)) from books;
