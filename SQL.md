@@ -57,3 +57,13 @@ mysql실행 (권한부여필수)
 ## CONCAT(데이터 병합)
 SELECT CONCAT(컬럼1, 컬럼2, '텍스트', 컬럼3) AS '병합컬럼이름' from 테이블명;
 <br> SELECT 컬럼1 AS 변경이름, 컬럼2 AS 변경이름 CONCAT(컬럼1, 컬럼2, 컬럼3, '텍스트') AS '병합컬럼이름' from 테이블명;
+## SUBSTRING(slice)
+SELECT SUBSTRING('스트링내용', 1, 4)  => 스트링 내용에서 1번째~4번째 반환
+<br>
+SELECT SUBSTRING('스트링내용', 4)  => 스트링 내용에서 4번째~끝까지 반환
+<br>
+SELECT SUBSTRING('스트링내용', -4) => 스트링 내용에서 끝에서부터 3번째~끝까지 반환
+<br>
+ex) SELECT SUBSTRING(title, 1, 10) AS 'short title' FROM books;
+### CONCAT과 SUBSTRING 함께활용
+ex)SELECT CONCAT ( SUBSTRING(title, 1, 10), '...') AS 'short title' FROM books;
