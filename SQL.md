@@ -78,3 +78,9 @@ SELECT REPLACE('기본스트링', '변경할부분', '변경내용');
 ## REVERSE
 SELECT REVERSE('해당스트링');
 <br> 예제) select concat(author_name, reverse(author_name)) from books;
+
+## CHAR_LENGTH (글자수)
+SELECT author_lname, CHAR_LENGTH(author_lname) AS 'length' FROM books;
+
+## UPPER, LOWER (대/소문자)
+select upper(title) from books;
