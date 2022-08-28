@@ -67,3 +67,10 @@ SELECT SUBSTRING('스트링내용', -4) => 스트링 내용에서 끝에서부�
 ex) SELECT SUBSTRING(title, 1, 10) AS 'short title' FROM books;
 ### CONCAT과 SUBSTRING 함께활용
 ex)SELECT CONCAT ( SUBSTRING(title, 1, 10), '...') AS 'short title' FROM books;
+
+## REPLACE
+SELECT REPLACE('기본스트링', '변경할부분', '변경내용');
+<br>
+변경할 내용은 대소문자 구분함!!
+ex) select replace(title, 'e', '3') from books;
+<br> 다른 함수와 함께하는 예제)) select concat(substring(replace(title, 'e', '3'), 1, 10), '...') as 'new title' from books;
