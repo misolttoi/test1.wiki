@@ -154,3 +154,8 @@ SELECT SUM(column_name) from table_name;
 <br>
 group by + sum
 <br> select concat(author_fname, ' ', author_lname) as 'author', sum(pages) from books group by author_lname, author_fname order by sum(pages) desc;
+
+## AVG 평균(소숫점4째자리까지)
+select avg(column_name) from table_name;
+<br>
+select released_year, avg(stock_quantity) from books group by released_year;
