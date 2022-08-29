@@ -104,3 +104,13 @@ ex) select title, author_fname, page, release_year from books order by 3 desc;
 만약 order by 뒤에 두개이상의 column이 온다면, 첫번째 column이 첫번째 기준이고, 두번째 column이 그 다음 기준점으로 정렬하는 것이다.
 <br>
 ex) select title, author_fname, author_lname, release_year from books order by author_lname, author_fname;
+
+## LIMIT - 결과값 제한하여 보여주기
+select title from books limit 10;
+<br>
+ex) select title, released_year from books order by released_year desc limit 5;
+<br><br>
+limit 첫째숫자, 둘째숫자 (=>3,2이면 4번째부터 4+2번째까지)
+<br>
+ex) select title, released_year from books order by released_year desc limit 0, 5;
+ex) select title from books limit 10, 12838492340;
