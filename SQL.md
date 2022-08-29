@@ -149,3 +149,8 @@ select author_fname, author_lname, min(released_year) from books group bt author
 <br>
 저자별로 가장많은페이지의 책인 것을 나타냄 : ex) select concat(author_fname, ' ' , author_lname) as 'author', max(pages) as 'longest book' from books group by author_lname, author_fname;
 
+## SUM
+SELECT SUM(column_name) from table_name;
+<br>
+group by + sum
+<br> select concat(author_fname, ' ', author_lname) as 'author', sum(pages) from books group by author_lname, author_fname order by sum(pages) desc;
