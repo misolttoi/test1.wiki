@@ -84,3 +84,10 @@ SELECT author_lname, CHAR_LENGTH(author_lname) AS 'length' FROM books;
 
 ## UPPER, LOWER (대/소문자)
 select upper(title) from books;
+
+## DISTINCT (중복제거)
+distinct 는 select 바로 뒤에 옴
+<br>
+ex) SELECT DISTINCT column_name FROM table_name;
+<br>
+select distinct concat(author_fname, ' ', author_lname)as 'full name' from books;
