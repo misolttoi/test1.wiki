@@ -132,3 +132,10 @@ select count(*) from table_name;
 <br> ex) select count(distinc author_fname, author_lname) from books;
 <br><br>
 title에 the가 포함된 항목 갯수 찾기 ex) select count(*) from books where title like '%the%';
+
+
+## GROUP BY (그룹핑)
+author_lname 기준으로 그룹핑됩니다.
+<br> ex) select author_lname, count(*) from books group by author_lname;
+<br>
+ex) select released_year, count(*) from books group by released_year order by released_year desc;
