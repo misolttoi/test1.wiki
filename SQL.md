@@ -91,3 +91,16 @@ distinct 는 select 바로 뒤에 옴
 ex) SELECT DISTINCT column_name FROM table_name;
 <br>
 select distinct concat(author_fname, ' ', author_lname)as 'full name' from books;
+
+## order by : 정렬기준 (그냥은 순차적, 끝에 DESC붙이면 역순)
+select column_name from table_name order by column_name;
+<br>
+ex) select title, author_lname from books order by author_lname desc;
+<br>
+만약 order by 뒤에 숫자를 붙이면(order by 2), select한 column_name 의 순서에 맞는 column이 기준이되어 정렬하는 것이다.
+<br>
+ex) select title, author_fname, page, release_year from books order by 3 desc;
+<br>
+만약 order by 뒤에 두개이상의 column이 온다면, 첫번째 column이 첫번째 기준이고, 두번째 column이 그 다음 기준점으로 정렬하는 것이다.
+<br>
+ex) select title, author_fname, author_lname, release_year from books order by author_lname, author_fname;
