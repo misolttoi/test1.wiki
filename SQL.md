@@ -144,3 +144,8 @@ ex) select released_year, count(*) from books group by released_year order by re
 select MIN(column_name), title from table_name;
 <br>
 select MAX(column_name) from table_name;
+<br>
+select author_fname, author_lname, min(released_year) from books group bt author_lname, author_fname;
+<br>
+저자별로 가장많은페이지의 책인 것을 나타냄 : ex) select concat(author_fname, ' ' , author_lname) as 'author', max(pages) as 'longest book' from books group by author_lname, author_fname;
+
