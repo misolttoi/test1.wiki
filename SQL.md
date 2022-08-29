@@ -159,3 +159,7 @@ group by + sum
 select avg(column_name) from table_name;
 <br>
 select released_year, avg(stock_quantity) from books group by released_year;
+
+# 자료형
+## VARCHAR(메모리가변적) VS CHAR(메모리 변화x)
+## DECIMAL(5,2)   => 소숫점포함5자리 & 소숫점 2자리까지 ex) 999.99 
