@@ -115,8 +115,11 @@ limit 첫째숫자, 둘째숫자 (=>3,2이면 4번째부터 4+2번째까지)
 ex) select title, released_year from books order by released_year desc limit 0, 5;
 ex) select title from books limit 10, 12838492340;
 
-## LIKE
+## LIKE(패턴매치)
 where column_name like '%검색할부분%';
 <br>
 ex) select author_fname from books where author_fname like "%da%";  => 앞뒤로 da가 포함된 author_fname 컬럼의 값들이 나온다
 <br> 만약 "da%" 이면 da로 시작하는 값이 추출, "%the%"이면 the가 포함된 값이 추출된다. "the" 라면 the인 값만 추출된다
+<br> where stock_quantity like '___'    => 언더바 갯수가 자리숫자임
+<br> where phone_number like '(___)___-____';   =>(___)___-____ 형태의 값 추출
+<br> select title from books where title like "%\%%";    => % 가 들어간 타이틀 값 추출 
