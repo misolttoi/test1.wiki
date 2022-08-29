@@ -118,4 +118,5 @@ ex) select title from books limit 10, 12838492340;
 ## LIKE
 where column_name like '%검색할부분%';
 <br>
-ex) select author_fname from books where author_fname like "%da%";  => da가 포함된 author_fname 컬럼의 값들이 나온다
+ex) select author_fname from books where author_fname like "%da%";  => 앞뒤로 da가 포함된 author_fname 컬럼의 값들이 나온다
+<br> 만약 "da%" 이면 da로 시작하는 값이 추출, "the"이면 the가 완전히 포함된 값이 추출된다
