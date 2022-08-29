@@ -123,3 +123,12 @@ ex) select author_fname from books where author_fname like "%da%";  => 앞뒤로
 <br> where stock_quantity like '___'    => 언더바 갯수가 자리숫자임
 <br> where phone_number like '(___)___-____';   =>(___)___-____ 형태의 값 추출
 <br> select title from books where title like "%\%%";    => % 가 들어간 타이틀 값 추출 
+
+## COUNT
+select count(*) from table_name;
+<br>
+중복제거: 
+<br> ex) select count(distinct author_fname) from books;
+<br> ex) select count(distinc author_fname, author_lname) from books;
+<br><br>
+title에 the가 포함된 항목 갯수 찾기 ex) select count(*) from books where title like '%the%';
