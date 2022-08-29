@@ -83,7 +83,7 @@ SELECT REVERSE('해당스트링');
 SELECT author_lname, CHAR_LENGTH(author_lname) AS 'length' FROM books;
 
 ## UPPER, LOWER (대/소문자)
-select upper(title) from books;
+select upper(column_name) from table_name;
 
 ## DISTINCT (중복제거)
 distinct 는 select 바로 뒤에 옴
@@ -106,7 +106,7 @@ ex) select title, author_fname, page, release_year from books order by 3 desc;
 ex) select title, author_fname, author_lname, release_year from books order by author_lname, author_fname;
 
 ## LIMIT - 결과값 제한하여 보여주기
-select title from books limit 10;
+select column_name from table_name limit 숫자;
 <br>
 ex) select title, released_year from books order by released_year desc limit 5;
 <br><br>
@@ -114,3 +114,8 @@ limit 첫째숫자, 둘째숫자 (=>3,2이면 4번째부터 4+2번째까지)
 <br>
 ex) select title, released_year from books order by released_year desc limit 0, 5;
 ex) select title from books limit 10, 12838492340;
+
+## LIKE
+where column_name like '%검색할부분%';
+<br>
+ex) select author_fname from books where author_fname like "%da%";  => da가 포함된 author_fname 컬럼의 값들이 나온다
