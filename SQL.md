@@ -139,3 +139,8 @@ author_lname 기준으로 그룹핑됩니다.
 <br> ex) select author_lname, count(*) from books group by author_lname;
 <br>
 ex) select released_year, count(*) from books group by released_year order by released_year desc;
+
+## MAX, MIN
+select MIN(column_name), title from table_name;
+<br>
+select MAX(column_name) from table_name;
