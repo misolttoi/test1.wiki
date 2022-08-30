@@ -210,3 +210,7 @@ select birthdt, date_add(birthdt, interval 3 quarter) from people;
 ### AND, OR, >, <, BETWEEN x AND y,NOT BETWEEN x AND Y, !=, NOT LIKE
 ex) select name, birthdt from people where birthdt BETWEEN CAST('1980-01-01' AS DATETIME) AND CAST('2000-01-01' AS DATETIME);
 <br> 위 같은 케이스는 datetime을 캐스트해야함
+
+### IN
+select title, author_lname from books where author_lname='carver' OR author_lname='lahiri' OR author_lname='smith';
+<br> === select title, author_lname from books where author_lname in ('carver', 'lahiri', 'smith');
