@@ -161,5 +161,7 @@ select avg(column_name) from table_name;
 select released_year, avg(stock_quantity) from books group by released_year;
 
 # 자료형
-## VARCHAR(메모리가변적) VS CHAR(메모리 변화x)
-## DECIMAL(5,2)   => 소숫점포함5자리 & 소숫점 2자리까지 ex) 999.99 
+###  VARCHAR(메모리가변적) VS CHAR(메모리 변화x)
+###  DECIMAL(5,2)   => 소숫점포함5자리 & 소숫점 2자리까지 ex) 999.99 
+###  DECIAML(가장정밀도가 높다)> DOUBLE(중간 정밀도) > FLOAT(숫자 유실 위험이 있다.=정밀도가 낮다)
+###  DATE, TIME, DATETIME
