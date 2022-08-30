@@ -189,3 +189,11 @@ select date_format(column_name, '%D-%M-%Y') from table_name;
 select date_format(birthdate, 'was born %W') from people;
 <br>
 대문자 Y 이면 연도4자리, 소문자 y 이면 연도 2자리, 대문자w면 요일(문자화), 소문자 w 이면 요일(숫자카운팅으로) 제공
+###  날짜계산방법
+select datediff(now(), birthdate) from people;  => 두 날짜의 날짜차이계산
+<br>
+select birthdt, date_add(birthdt, interval 1 month) from people;
+<br>
+select birthdt, date_add(birthdt, interval 30 second) from people;
+<br>
+select birthdt, date_add(birthdt, interval 3 quarter) from people;
