@@ -165,3 +165,12 @@ select released_year, avg(stock_quantity) from books group by released_year;
 ###  DECIMAL(5,2)   => 소숫점포함5자리 & 소숫점 2자리까지 ex) 999.99 
 ###  DECIAML(가장정밀도가 높다)> DOUBLE(중간 정밀도) > FLOAT(숫자 유실 위험이 있다.=정밀도가 낮다)
 ###  DATE, TIME, DATETIME
+DATE : 'XXXX-XX-XX'
+<br> TIME : 'XX:XX:XX'
+<br> DATETIME : 'XXXX-XX-XX XX:XX:XX'
+<br>CURDATE() - gives current date   => select curdate();
+<br>
+CURTIME() - gives current time.  => select curtime();
+<br>
+NOW() - gives current date and time.  => select now();
+<br> ex) insert into table_name (column_name, birthdate, birthtime, birthdt) values('column_value_string', curdate(), curtime(), now());
