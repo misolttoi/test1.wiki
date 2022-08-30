@@ -183,3 +183,9 @@ DAYOFWEEK(column_name) => 일요일1, 월요일2, ... 금요일 6, 토요일 7 �
 DAYOFYEAR(column_name) => 한 해의 첫날부터 그 날까지가 몇일인지 알려줌 (대신 date 정보가 반드시 있어야 함. time정보만 있다면 null로 돌려준다)
 <br>ex) select column_name1, dayofyear(column_name2) from table_name;
 <br> MONTH(); , MONTHNAME();
+### DATE_FORMAT()
+select date_format(column_name, '%D-%M-%Y') from table_name;
+<br>
+select date_format(birthdate, 'was born %W') from people;
+<br>
+대문자 Y 이면 연도4자리, 소문자 y 이면 연도 2자리, 대문자w면 요일(문자화), 소문자 w 이면 요일(숫자카운팅으로) 제공
