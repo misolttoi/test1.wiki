@@ -197,3 +197,5 @@ select birthdt, date_add(birthdt, interval 1 month) from people;
 select birthdt, date_add(birthdt, interval 30 second) from people;
 <br>
 select birthdt, date_add(birthdt, interval 3 quarter) from people;
+<br>
+계산 ) select birthdt, birthdt + interval 3 quarter + interval 5 hour from people;
