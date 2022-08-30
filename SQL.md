@@ -199,3 +199,9 @@ select birthdt, date_add(birthdt, interval 30 second) from people;
 select birthdt, date_add(birthdt, interval 3 quarter) from people;
 <br>
 계산 ) select birthdt, birthdt + interval 3 quarter + interval 5 hour from people;
+
+### TIMESTAMP
+타임스탬프 테이블 생성 : create table comments (content VARCHAR(100), created_at TIMESTAMP default now());
+<br>select * from comments order by created_at;
+<br> 타임스탬프 수정 테이블 생성 : CREATE TABLE comment2 (content VARCHAR(100), changed_at TIMESTAMP DEFAULT NOW() ON UPDATE CURRENT_TIMESTAMP);
+<br> 타임스탬프 수정 내용 반영 : UPDATE table_name SET column_name="수정값" WHERE column_name="기존값";
