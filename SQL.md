@@ -214,3 +214,4 @@ ex) select name, birthdt from people where birthdt BETWEEN CAST('1980-01-01' AS 
 ### IN
 select title, author_lname from books where author_lname='carver' OR author_lname='lahiri' OR author_lname='smith';
 <br> === select title, author_lname from books where author_lname in ('carver', 'lahiri', 'smith');
+<br><br> 2000년 이후에 출간된 책 중 홀수년도 출간된 책의 데이터 추출 ex) select title, released_year from books where released_year >=2000 AND released_year % 2 !=0 order by released_year;
