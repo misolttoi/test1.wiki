@@ -168,9 +168,18 @@ select released_year, avg(stock_quantity) from books group by released_year;
 DATE : 'XXXX-XX-XX'
 <br> TIME : 'XX:XX:XX'
 <br> DATETIME : 'XXXX-XX-XX XX:XX:XX'
-<br>CURDATE() - gives current date   => select curdate();
+<br><br>CURDATE() - gives current date   => select curdate();
 <br>
 CURTIME() - gives current time.  => select curtime();
 <br>
 NOW() - gives current date and time.  => select now();
 <br> ex) insert into table_name (column_name, birthdate, birthtime, birthdt) values('column_value_string', curdate(), curtime(), now());
+<br><br>DAY(column_name) =>몇일인지 출력
+<br>
+DAYNAME(column_name) => 무슨요일인지 출력
+<br>
+DAYOFWEEK(column_name) => 일요일1, 월요일2, ... 금요일 6, 토요일 7 로 출력
+<br>
+DAYOFYEAR(column_name) => 한 해의 첫날부터 그 날까지가 몇일인지 알려줌 (대신 date 정보가 반드시 있어야 함. time정보만 있다면 null로 돌려준다)
+<br>ex) select column_name1, dayofyear(column_name2) from table_name;
+<br> MONTH(); , MONTHNAME();
