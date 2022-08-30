@@ -205,3 +205,8 @@ select birthdt, date_add(birthdt, interval 3 quarter) from people;
 <br>select * from comments order by created_at;
 <br> 타임스탬프 수정 테이블 생성 : CREATE TABLE comment2 (content VARCHAR(100), changed_at TIMESTAMP DEFAULT NOW() ON UPDATE CURRENT_TIMESTAMP);
 <br> 타임스탬프 수정 내용 반영 : UPDATE table_name SET column_name="수정값" WHERE column_name="기존값";
+
+## 논리연산자 (주로 where 뒤에 붙음)
+### AND, OR, >, <, BETWEEN x AND y,NOT BETWEEN x AND Y, !=, NOT LIKE
+ex) select name, birthdt from people where birthdt BETWEEN CAST('1980-01-01' AS DATETIME) AND CAST('2000-01-01' AS DATETIME);
+<br> 위 같은 케이스는 datetime을 캐스트해야함
